@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
 // Pour GitHub Pages : BASE_PATH=/nom-du-depot/ npm run build
-const base = process.env.BASE_PATH || './'
+const base = '/Finora/'
 
 export default defineConfig({
   base,
